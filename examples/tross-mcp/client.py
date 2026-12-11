@@ -145,7 +145,7 @@ async def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--url", default="https://mcp.ontross.com/sandbox/mcp")
+    p.add_argument("--url", default="https://mcp.trosshealth.com/sandbox/mcp")
     p.add_argument("--query", default="chart preparation")
     p.add_argument("--operation")
     p.add_argument("--connection")

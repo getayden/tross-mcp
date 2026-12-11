@@ -1,8 +1,8 @@
 # Workflow examples
 
-Ask your assistant to find the operation first. Tross returns its required inputs, available fields and whether it reads or writes. Supported workflows vary by connection; see the [capability directory](https://app.ontross.com/mcp/catalog).
+Ask your assistant to find the operation first. Tross returns its required inputs, available fields and whether it reads or writes. Supported workflows vary by connection; see the [capability directory](https://trosshealth.com/mcp/catalog).
 
-These examples use demo patient and encounter `1001` on `demo-ecw`. [Connect to the sandbox](https://app.ontross.com/mcp/connect?mode=sandbox) to try them.
+These examples use demo patient and encounter `1001` on `demo-ecw`. [Connect to the sandbox](https://trosshealth.com/mcp/connect?mode=sandbox) to try them.
 
 ## Prepare a chart
 

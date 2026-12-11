@@ -26,10 +26,10 @@ The example uploads the local file as bytes and includes its attachment ID in th
 
 ## Use your production connection
 
-Obtain an access token through your client's OAuth flow and store it in `TROSS_ACCESS_TOKEN`. Request resource `https://mcp.ontross.com/mcp` with `tross:read` and, for proposals/uploads, `tross:write`. Then explicitly pass the production URL:
+Obtain an access token through your client's OAuth flow and store it in `TROSS_ACCESS_TOKEN`. Request resource `https://mcp.trosshealth.com/mcp` with `tross:read` and, for proposals/uploads, `tross:write`. Then explicitly pass the production URL:
 
 ```sh
-python client.py --url https://mcp.ontross.com/mcp --query 'patient notes'
+python client.py --url https://mcp.trosshealth.com/mcp --query 'patient notes'
 ```
 
 Use the connection ID returned by `tross_list_connections` and inputs for your authorized records. Keep tokens out of prompts, logs and source control.
