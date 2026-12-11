@@ -4,21 +4,25 @@ Start at [Try Tross MCP](https://trosshealth.com/mcp/connect). The default is th
 
 ## ChatGPT
 
-1. Open [ChatGPT Plugins](https://chatgpt.com/plugins) and select **+ → Create MCP App**.
-2. Enter **Tross MCP**, paste `https://mcp.trosshealth.com/sandbox/mcp` and choose **No authentication**.
-3. Create the app, connect it and select **Try in chat**.
-4. Ask **“Use Tross MCP to prepare Alex Morgan’s chart for eCW encounter 1001.”**
+1. Open [ChatGPT Plugins](https://chatgpt.com/plugins). Select **Add**, then **Custom**.
+2. Set **Name** to **Tross MCP** and **Description** to **Healthcare workflows with approved actions.**
+3. Under **Connection**, enter `https://mcp.trosshealth.com/sandbox/mcp`. Set **Authentication** to **No authentication**.
+4. Review the warning, select **I understand and want to continue**, then **Create as a plugin**.
+5. Install the plugin. Start a new chat, type **@**, and select **Tross MCP**.
+6. Ask **“Use Tross MCP to prepare Alex Morgan’s chart for eCW encounter 1001.”**
 
-If app creation is unavailable, check **Settings → Security and login → Developer mode**. Workspace policy may require an administrator. See [OpenAI's setup guide](https://developers.openai.com/plugins/deploy/connect-chatgpt).
+Custom MCP plugin availability depends on your account and workspace policy. If **Add → Custom** is missing, ask your administrator to enable it. See [OpenAI’s setup reference](https://developers.openai.com/plugins/deploy/connect-chatgpt).
 
 ## Claude
 
-1. Open [Claude Connectors](https://claude.ai/customize/connectors) and choose **Add custom connector**.
-2. Enter **Tross MCP** and `https://mcp.trosshealth.com/sandbox/mcp`.
-3. Choose **No sign-in** and connect.
-4. Enable Tross in a new chat and ask for the sample chart above.
+1. Open [Customize → Connectors](https://claude.ai/customize/connectors). Select **+ Add**, then **Add custom connector**.
+2. Enter `https://mcp.trosshealth.com/sandbox/mcp` as the remote MCP server URL. Select **Continue**.
+3. Check the name is **Tross MCP**. Under **Sign-in method**, select **No sign-in**.
+4. Select **Add**, then **Connect**.
+5. In a new chat, open **+ → Connectors** and enable **Tross MCP**.
+6. Ask for the sample chart above.
 
-Claude may also ask permission to use a tool. This is separate from approving a write in Tross.
+For Team or Enterprise, an owner first adds the connector under **Organization settings → Connectors → Add → Custom → Web**. Members then open **Customize → Connectors** and select **Connect**. See [Claude’s setup reference](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
 
 ## Claude Code
 
@@ -36,7 +40,7 @@ The sandbox uses synthetic records. Keep the `sandbox_session` returned by Tross
 
 For your own EHR and payer records, [request production access](https://trosshealth.com/mcp/request-access). Existing customers can open [Connect your account](https://trosshealth.com/mcp/connect?mode=production).
 
-Use `https://mcp.trosshealth.com/mcp` with **OAuth** in ChatGPT or sign in to Tross in Claude. Production sign-in and account review remain on the existing Tross domain; no account is needed for the sandbox. For Claude Code:
+Follow the same steps above with `https://mcp.trosshealth.com/mcp`. In ChatGPT, set **Authentication** to **OAuth**. In Claude, set **Sign-in method** to **OAuth** and keep **Claude’s OAuth client (CIMD)**. Complete Tross sign-in when prompted. Production sign-in and account review remain on the existing Tross domain; no account is needed for the sandbox. For Claude Code:
 
 ```sh
 claude mcp add --transport http tross https://mcp.trosshealth.com/mcp
