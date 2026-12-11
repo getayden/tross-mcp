@@ -4,7 +4,7 @@
 
 You choose which Tross connections and operations an assistant can use. Available workflows also depend on your provider and existing account permissions. Provider credentials stay with Tross.
 
-Review access in [Connections & access](https://app.ontross.com/mcp/settings). An organization administrator can select **Edit access** to change permitted operations. Removing an operation also cancels its pending work; revoking the grant prevents the assistant from using the connection.
+Review access in [Connections & access](https://trosshealth.com/mcp/settings). An organization administrator can select **Edit access** to change permitted operations. Removing an operation also cancels its pending work; revoking the grant prevents the assistant from using the connection.
 
 ## Approve a change
 
